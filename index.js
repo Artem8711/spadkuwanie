@@ -48,7 +48,7 @@ class Transport extends Vehicle {
 }
 
 const bus = new PassengerTransport(
-   { length: 10, width: 2.5, height: 3.2 },
+   { length: 1, width: 1, height: 1 },
    'Mercedes',
    'Sprinter',
    '2018-04-01',
@@ -60,12 +60,6 @@ console.log(bus.getFullInfo());
 console.log(bus.addPassenger());
 console.log(bus.passengerCount);
 
-const car = new Transport(
-   { length: 12, width: 2.6, height: 3.8 },
-   'BMW',
-   '520',
-   '2015-06-15',
-   `250`
-);
+const car = new Transport({ length: 1, width: 1, height: 1 }, 'BMW', '520', '2015-06-15', `250`);
 
 console.log(car.getFullInfo());
